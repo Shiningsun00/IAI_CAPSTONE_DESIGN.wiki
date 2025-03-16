@@ -5,9 +5,9 @@
 ### 2-2. ANSYS fluent 학생용 버전과 정확도와 속도적인 측면에서 어떠한 차이를 보이는 지 확인
 ### 2-3. 풍동을 통한 실험 검증을 하면 좋기는 할 듯 ㅎㅎ
 Ref:    
-[1] https://www.sciencedirect.com/science/article/pii/S0045782523001664
-[2] https://arc.aiaa.org/doi/epdf/10.2514/6.2022-0187
-[3] https://arxiv.org/abs/2401.08705
-[4] https://github.com/lululxvi/deepxde/issues/634
-[5] https://pasus.tistory.com/162
-[6] 
+[1] https://www.sciencedirect.com/science/article/pii/S0045782523001664   
+[2] https://arc.aiaa.org/doi/epdf/10.2514/6.2022-0187   
+[3] https://arxiv.org/abs/2401.08705   
+[4] https://github.com/lululxvi/deepxde/issues/634   
+[5] https://pasus.tistory.com/162   
+[6]     
