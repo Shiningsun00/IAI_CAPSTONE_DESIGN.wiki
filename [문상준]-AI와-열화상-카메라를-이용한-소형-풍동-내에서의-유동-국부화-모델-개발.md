@@ -8,7 +8,9 @@
 3. 연구실에 비해 온도와 진동 등의 환경을 정밀하게 변인 통제할 수 있는 환경이 아님.   
 
 이러한 어려움으로 인해 소형 풍동의 성능을 높이고자 AI 모델을 활용하여 문제를 개선하고자 함.   
-Ref: [1] [Wind Tunnel and Flight Test Experiments](https://paperswithcode.com/dataset/laminar-turbulent-flow)   
+Ref:    
+[1] [Wind Tunnel and Flight Test Experiments](https://paperswithcode.com/dataset/laminar-turbulent-flow)   
+[2] https://paperswithcode.com/dataset/laminar-turbulent-flow   
 
 ## 2. 개발 방향
 ### 2-1. Dataset 학습을 통한 고성능 AI 모델 개발    
