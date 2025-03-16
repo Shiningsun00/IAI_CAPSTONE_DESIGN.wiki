@@ -1,0 +1,2 @@
+Ref:   
+[1] https://www.mdpi.com/2226-4310/12/1/36#:~:text=AI%2C%20AI%20Sensors%2C%20Air%2C%20Algorithms%2C%20Allergies%2C%20Alloys%2C,Applied%20System%20Innovation%20(ASI)%2C%20AppliedChem%2C%20AppliedMath%2C%20Aquaculture
