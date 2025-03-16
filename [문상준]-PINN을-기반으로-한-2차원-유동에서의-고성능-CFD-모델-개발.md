@@ -14,4 +14,3 @@ Ref:
 [3] https://arxiv.org/abs/2401.08705   
 [4] https://github.com/lululxvi/deepxde/issues/634   
 [5] https://pasus.tistory.com/162   
-[6] file:///C:/Users/dsmsj/Downloads/Tayetal.-2020-InvestigationofApplyingPhysicsInformedNeuralNetworksPINNandVariantson2DAerodynamicsProblems%20(1).pdf
