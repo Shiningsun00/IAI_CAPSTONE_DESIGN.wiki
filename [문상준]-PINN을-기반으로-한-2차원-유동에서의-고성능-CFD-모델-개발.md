@@ -3,6 +3,7 @@
 ## 2. 개발 방향
 ### 2-1. 논문을 통해 PINN을 기반을 한 유동 해석 모델 개발
 ### 2-2. ANSYS fluent 학생용 버전과 정확도와 속도적인 측면에서 어떠한 차이를 보이는 지 확인
+정확도는 Altair로 검증
 ### 2-3. 풍동을 통한 실험 검증을 하면 좋기는 할 듯 ㅎㅎ
 Ref:    
 [1] https://www.sciencedirect.com/science/article/pii/S0045782523001664   
