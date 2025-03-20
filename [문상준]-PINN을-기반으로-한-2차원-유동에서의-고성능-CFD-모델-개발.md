@@ -14,3 +14,8 @@ Ref:
 [3] https://arxiv.org/abs/2401.08705   
 [4] https://github.com/lululxvi/deepxde/issues/634   
 [5] https://pasus.tistory.com/162   
+[6] https://www.sciencedirect.com/science/article/abs/pii/S0045793012001880    
+[7] https://www.sciencedirect.com/science/article/pii/S2214785320379918?casa_token=HHLsrm_41-IAAAAA:O7TJqckaFr36UN76ofIkaNqytjsADeRJmFPBxacA8hPQY130Zm5Zf41NYTtkK8Ta3AaL_fdLua9I   
+[8] https://arc.aiaa.org/doi/pdf/10.2514/6.2022-0187   
+[9] https://www.google.com/search?q=model+rocket+nozzle+optimization&sca_esv=a9a17715c624a2d7&udm=2&biw=1707&bih=898&sxsrf=AHTn8zrYskV2iOJ0n4X0wFCzOkcEKON3Dg%3A1742263042896&ei=AtPYZ5G4Nr3f1e8P9Z3j-AU&ved=0ahUKEwiRwZvOw5KMAxW9b_UHHfXOGF8Q4dUDCBE&uact=5&oq=model+rocket+nozzle+optimization&gs_lp=EgNpbWciIG1vZGVsIHJvY2tldCBub3p6bGUgb3B0aW1pemF0aW9uSNQIUNYGWNYGcAF4AJABAJgBfqABfqoBAzAuMbgBA8gBAPgBAZgCAKACAJgDAIgGAZIHAKAHLbIHALgHAA&sclient=img   
+
